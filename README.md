@@ -6,12 +6,12 @@ Los notebooks se entregan ya ejecutados, con todas sus salidas y gráficos. Cada
 
 | Notebook | Contenido | Abrir |
 |---|---|---|
-| [Periodo 0 · Nociones básicas y primeros modelos](Periodo_0_Nociones_basicas_y_primeros_modelos.ipynb) | Vocabulario, del enunciado al modelo, y tres casos: raciones (programación lineal), guardias a puestos (asignación) y cámaras (cobertura) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/radix1001/optimizacion-periodo-0/blob/main/Periodo_0_Nociones_basicas_y_primeros_modelos.ipynb) |
+| [Periodo 0 · Nociones básicas y primeros modelos](Periodo_0_Nociones_basicas_y_primeros_modelos.ipynb) | Vocabulario, del enunciado al modelo, y tres casos: raciones (programación lineal), guardias a puestos (asignación) y cámaras (cobertura). Los mismos casos se resuelven también en Python puro, sin librerías | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/radix1001/optimizacion-periodo-0/blob/main/Periodo_0_Nociones_basicas_y_primeros_modelos.ipynb) |
 | [Periodo 1 · Modelar y resolver de forma exacta](Periodo_1_Modelar_y_resolver_de_forma_exacta.ipynb) | Partes de un modelo, branch and bound, cota y gap, y el modelo de reasignación penitenciaria | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/radix1001/optimizacion-periodo-0/blob/main/Periodo_1_Modelar_y_resolver_de_forma_exacta.ipynb) |
 | [Periodo 2 · Tamaño, formulación y límites](Periodo_2_Tamano_formulacion_y_limites.ipynb) | Crecimiento combinatorio, experimento con instancias más grandes y reducción del modelo de turnos de guardias | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/radix1001/optimizacion-periodo-0/blob/main/Periodo_2_Tamano_formulacion_y_limites.ipynb) |
 | [Periodo 3 · Heurísticas y búsqueda tabú](Periodo_3_Heuristicas_y_busqueda_tabu.ipynb) | Heurística golosa, búsqueda local, búsqueda tabú y comparación con el solver | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/radix1001/optimizacion-periodo-0/blob/main/Periodo_3_Heuristicas_y_busqueda_tabu.ipynb) |
 
-Cada periodo dura cerca de 100 minutos. Conviene seguirlos en orden.
+Cada periodo dura entre 100 y 120 minutos. Conviene seguirlos en orden.
 
 ## Cómo ejecutarlos
 
